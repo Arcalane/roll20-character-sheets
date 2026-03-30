@@ -135,3 +135,6 @@ Added Species/Career/Specialization data from many of the more recent books.
 	
 6.5.1 Updates
 Moved sheet icons to local images to prevent circumvent the UK blocking imgur.com and further issues in the future.
+
+6.5.2 Updates
+Fixed encumbrancemax errors on rolls by changing to appropriately camelcased "encumbranceMax"

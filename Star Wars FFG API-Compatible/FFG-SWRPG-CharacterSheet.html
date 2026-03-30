@@ -10,7 +10,7 @@
             <tr>
                 <td><label>Version</label></td>
                 <td>
-                    6.5.1
+                    6.5.2
                 </td>
                 <td style="width: 28%;"><label data-i18n="moreinfo">For more information on this version visit:</label></td>
                 <td><input disabled value="https://raw.githubusercontent.com/Roll20/roll20-character-sheets/refs/heads/master/Star%20Wars%20FFG%20API-Compatible/README.md" type="text"/></td>
@@ -151,7 +151,7 @@
                         <td rowspan="2">
                             <label class="sheet-label-title" data-i18n="encum">Encum</label>
                             <input name="attr_encumbrance_max" type="number" min="1" value="1" />
-                            <input name="attr_encumbrancemax" type="hidden" value="@{encumbrance|max}" disabled />
+                            <input name="attr_encumbranceMax" type="hidden" value="@{encumbrance|max}" disabled />
                             <input name="attr_encumbrance" type="number" min="0" value="0" /><br />
                             <label class="sheet-label-threshold" data-i18n="threshold">Threshold</label>
                             <label class="sheet-label-current" data-i18n="current">Current</label>
@@ -920,7 +920,7 @@
                                     <input type="text" name="attr_diceAthletics" />
                                 </div>
                             </td>
-                            <td><button type='roll' name='roll_Athletics' value='!eed characterID(@{character_id}) label(skill:Athletics) @{diceAthletics} encum(@{encumbrancemax}|@{encumbrance}) skill(@{rankAthletics}|@{brawn}|Athletics) @{dicePool} (gmdice)'></button></td>
+                            <td><button type='roll' name='roll_Athletics' value='!eed characterID(@{character_id}) label(skill:Athletics) @{diceAthletics} encum(@{encumbranceMax}|@{encumbrance}) skill(@{rankAthletics}|@{brawn}|Athletics) @{dicePool} (gmdice)'></button></td>
                         </tr><!--Athletics-->
                         <tr data-i18n-list-item="charm">
                             <td>
@@ -1010,7 +1010,7 @@
                                     <input type="text" name="attr_diceCoordination" />
                                 </div>
                             </td>
-                            <td><button type='roll' name='roll_Coordination' value='!eed characterID(@{character_id}) label(skill:Coordination) @{diceCoordination} encum(@{encumbrancemax}|@{encumbrance}) skill(@{rankCoordination}|@{agility}|Coordination) @{dicePool} (gmdice)'></button></td>
+                            <td><button type='roll' name='roll_Coordination' value='!eed characterID(@{character_id}) label(skill:Coordination) @{diceCoordination} encum(@{encumbranceMax}|@{encumbrance}) skill(@{rankCoordination}|@{agility}|Coordination) @{dicePool} (gmdice)'></button></td>
                         </tr><!--Coordination-->
                         <tr data-i18n-list-item="deception">
                             <td>
@@ -1154,7 +1154,7 @@
                                     <input type="text" name="attr_dicePlanetary" />
                                 </div>
                             </td>
-                            <td><button type='roll' name='roll_Planetary' value='!eed characterID(@{character_id}) label(skill:Piloting - Planetary) @{dicePlanetary} encum(@{encumbrancemax}|@{encumbrance}) skill(@{rankPlanetary}|@{agility}|PilotingPlanetary) @{dicePool} (gmdice)'></button></td>
+                            <td><button type='roll' name='roll_Planetary' value='!eed characterID(@{character_id}) label(skill:Piloting - Planetary) @{dicePlanetary} encum(@{encumbranceMax}|@{encumbrance}) skill(@{rankPlanetary}|@{agility}|PilotingPlanetary) @{dicePool} (gmdice)'></button></td>
                         </tr><!--Piloting (Planetary)-->
                         <tr data-i18n-list-item="pilotings">
                             <td>
@@ -1172,7 +1172,7 @@
                                     <input type="text" name="attr_diceSpace" />
                                 </div>
                             </td>
-                            <td><button type='roll' name='roll_Space' value='!eed characterID(@{character_id}) label(skill:Piloting - Space) @{diceSpace} encum(@{encumbrancemax}|@{encumbrance}) skill(@{rankSpace}|@{agility}|PilotingSpace) @{dicePool} (gmdice)'></button></td>
+                            <td><button type='roll' name='roll_Space' value='!eed characterID(@{character_id}) label(skill:Piloting - Space) @{diceSpace} encum(@{encumbranceMax}|@{encumbrance}) skill(@{rankSpace}|@{agility}|PilotingSpace) @{dicePool} (gmdice)'></button></td>
                         </tr><!--Piloting (Space)-->
                         <tr data-i18n-list-item="resilience">
                             <td>
@@ -1190,7 +1190,7 @@
                                     <input type="text" name="attr_diceResilience" />
                                 </div>
                             </td>
-                            <td><button type='roll' name='roll_Resilience' value='!eed characterID(@{character_id}) label(skill:Resilience) @{diceResilience} encum(@{encumbrancemax}|@{encumbrance}) skill(@{rankResilience}|@{brawn}|Resilience) @{dicePool} (gmdice)'></button></td>
+                            <td><button type='roll' name='roll_Resilience' value='!eed characterID(@{character_id}) label(skill:Resilience) @{diceResilience} encum(@{encumbranceMax}|@{encumbrance}) skill(@{rankResilience}|@{brawn}|Resilience) @{dicePool} (gmdice)'></button></td>
                         </tr><!--Resilience-->
                         <tr data-i18n-list-item="skulduggery">
                             <td>
@@ -1226,7 +1226,7 @@
                                     <input type="text" name="attr_diceStealth" />
                                 </div>
                             </td>
-                            <td><button type='roll' name='roll_Stealth' value='!eed characterID(@{character_id}) label(skill:Stealth) @{diceStealth} encum(@{encumbrancemax}|@{encumbrance}) skill(@{rankStealth}|@{agility}|Stealth) @{dicePool} (gmdice)'></button></td>
+                            <td><button type='roll' name='roll_Stealth' value='!eed characterID(@{character_id}) label(skill:Stealth) @{diceStealth} encum(@{encumbranceMax}|@{encumbrance}) skill(@{rankStealth}|@{agility}|Stealth) @{dicePool} (gmdice)'></button></td>
                         </tr><!--Stealth-->
                         <tr data-i18n-list-item="streetwise">
                             <td>
@@ -1318,7 +1318,7 @@
                                     <input type="text" name="attr_diceLightsaber" />
                                 </div>
                             </td>
-                            <td><button type='roll' name='roll_Lightsaber' value='!eed characterID(@{character_id}) label(skill:Lightsaber) @{diceLightsaber} encum(@{encumbrancemax}|@{encumbrance}) skill(@{rankLightsaber}|@{charLightsaber}) @{dicePool} (gmdice)'></button></td>
+                            <td><button type='roll' name='roll_Lightsaber' value='!eed characterID(@{character_id}) label(skill:Lightsaber) @{diceLightsaber} encum(@{encumbranceMax}|@{encumbrance}) skill(@{rankLightsaber}|@{charLightsaber}) @{dicePool} (gmdice)'></button></td>
                         </tr><!--LightSaber-->
                         <tr data-i18n-list-item="brawl">
                             <td>
@@ -1336,7 +1336,7 @@
                                     <input type="text" name="attr_diceBrawl" />
                                 </div>
                             </td>
-                            <td><button type='roll' name='roll_Brawl' value='!eed characterID(@{character_id}) label(skill:Brawl) @{diceBrawl} encum(@{encumbrancemax}|@{encumbrance}) skill(@{rankBrawl}|@{brawn}) @{dicePool} (gmdice)'></button></td>
+                            <td><button type='roll' name='roll_Brawl' value='!eed characterID(@{character_id}) label(skill:Brawl) @{diceBrawl} encum(@{encumbranceMax}|@{encumbrance}) skill(@{rankBrawl}|@{brawn}) @{dicePool} (gmdice)'></button></td>
                         </tr><!--Brawl-->
                         <tr data-i18n-list-item="gunnery">
                             <td>
@@ -1354,7 +1354,7 @@
                                     <input type="text" name="attr_diceGunnery" />
                                 </div>
                             </td>
-                            <td><button type='roll' name='roll_Gunnery' value='!eed characterID(@{character_id}) label(skill:Gunnery) @{diceGunnery} encum(@{encumbrancemax}|@{encumbrance}) skill(@{rankGunnery}|@{agility}) @{dicePool} (gmdice)'></button></td>
+                            <td><button type='roll' name='roll_Gunnery' value='!eed characterID(@{character_id}) label(skill:Gunnery) @{diceGunnery} encum(@{encumbranceMax}|@{encumbrance}) skill(@{rankGunnery}|@{agility}) @{dicePool} (gmdice)'></button></td>
                         </tr><!--Gunnery-->
                         <tr data-i18n-list-item="melee">
                             <td>
@@ -1372,7 +1372,7 @@
                                     <input type="text" name="attr_diceMelee" />
                                 </div>
                             </td>
-                            <td><button type='roll' name='roll_Melee' value='!eed characterID(@{character_id}) label(skill:Melee) @{diceMelee} encum(@{encumbrancemax}|@{encumbrance}) skill(@{rankMelee}|@{brawn}) @{dicePool} (gmdice)'></button></td>
+                            <td><button type='roll' name='roll_Melee' value='!eed characterID(@{character_id}) label(skill:Melee) @{diceMelee} encum(@{encumbranceMax}|@{encumbrance}) skill(@{rankMelee}|@{brawn}) @{dicePool} (gmdice)'></button></td>
                         </tr><!--Melee-->
                         <tr data-i18n-list-item="rangedlight">
                             <td>
@@ -1390,7 +1390,7 @@
                                     <input type="text" name="attr_diceLight" />
                                 </div>
                             </td>
-                            <td><button type='roll' name='roll_Light' value='!eed characterID(@{character_id}) label(skill:Ranged - Light) @{diceLight} encum(@{encumbrancemax}|@{encumbrance}) skill(@{rankLight}|@{agility}) @{dicePool} (gmdice)'></button></td>
+                            <td><button type='roll' name='roll_Light' value='!eed characterID(@{character_id}) label(skill:Ranged - Light) @{diceLight} encum(@{encumbranceMax}|@{encumbrance}) skill(@{rankLight}|@{agility}) @{dicePool} (gmdice)'></button></td>
                         </tr><!--Ranged - Light-->
                         <tr data-i18n-list-item="rangedheavy">
                             <td>
@@ -1408,7 +1408,7 @@
                                     <input type="text" name="attr_diceHeavy" />
                                 </div>
                             </td>
-                            <td><button type='roll' name='roll_Heavy' value='!eed characterID(@{character_id}) label(skill:Ranged - Heavy) @{diceHeavy} encum(@{encumbrancemax}|@{encumbrance}) skill(@{rankHeavy}|@{agility}) @{dicePool} (gmdice)'></button></td>
+                            <td><button type='roll' name='roll_Heavy' value='!eed characterID(@{character_id}) label(skill:Ranged - Heavy) @{diceHeavy} encum(@{encumbranceMax}|@{encumbrance}) skill(@{rankHeavy}|@{agility}) @{dicePool} (gmdice)'></button></td>
                         </tr><!--Ranged - Heavy-->
                         </tbody>
                     </table><!--Combat Skills Section-->
@@ -1681,7 +1681,7 @@
                                             <label data-i18n="critical">Critical</label>
                                             <input name='attr_critical' type="text" value="0" />
                                         </td>
-                                        <td><button type='roll' name='roll_weapon' value='!eed characterID(@{character_id}) label(Weapon:@{weaponmake}|Damage:@{damage}|Critical:@{critical}|Range:@{weaponrange}|Qualities:@{weaponspecial}) @{weapondice} combat(personal) encum(@{encumbrancemax}|@{encumbrance}) @{weaponskill} @{weaponcondition} @{dicePool} (gmdice)'></button></td>
+                                        <td><button type='roll' name='roll_weapon' value='!eed characterID(@{character_id}) label(Weapon:@{weaponmake}|Damage:@{damage}|Critical:@{critical}|Range:@{weaponrange}|Qualities:@{weaponspecial}) @{weapondice} combat(personal) encum(@{encumbranceMax}|@{encumbrance}) @{weaponskill} @{weaponcondition} @{dicePool} (gmdice)'></button></td>
                                         <td>
                                             <label data-i18n="encum">Encum</label>
                                             <input name='attr_weapon-encum' type="text" value="0" />
@@ -3648,7 +3648,7 @@
                         <td rowspan="2">
                             <label class="sheet-label-title" data-i18n="encum">Encum</label>
                             <input name="attr_transport-beast-encumbrance_max" type="number" min="1" value="1" />
-                            <input name="attr_transport-beast-encumbrancemax" type="hidden" value="@{transport-beast-encumbrance|max}" disabled />
+                            <input name="attr_transport-beast-encumbranceMax" type="hidden" value="@{transport-beast-encumbrance|max}" disabled />
                             <input name="attr_transport-beast-encumbrance" type="number" max="99" min="0" value="0" /><br />
                             <label class="sheet-label-threshold" data-i18n="threshold">Threshold</label>
                             <label class="sheet-label-current" data-i18n="current">Current</label>
@@ -3898,7 +3898,7 @@
                                         <input type="text" name="attr_beast-diceAthletics" />
                                     </div>
                                 </td>
-                                <td><button type='roll' name='roll_Athletics' value='!eed characterID(@{character_id}) label(skill:Riding Beast-Athletics) @{beast-diceAthletics} encum(@{encumbrancemax}|@{encumbrance}) skill(@{beast-rankAthletics}|@{beast-brawn}|Athletics) @{dicePool} (gmdice)'></button></td>
+                                <td><button type='roll' name='roll_Athletics' value='!eed characterID(@{character_id}) label(skill:Riding Beast-Athletics) @{beast-diceAthletics} encum(@{encumbranceMax}|@{encumbrance}) skill(@{beast-rankAthletics}|@{beast-brawn}|Athletics) @{dicePool} (gmdice)'></button></td>
                             </tr><!--Athletics-->
                             <tr>
                                 <td>
@@ -3916,7 +3916,7 @@
                                         <input type="text" name="attr_beast-diceBrawl" />
                                     </div>
                                 </td>
-                                <td><button type='roll' name='roll_Brawl' value='!eed characterID(@{character_id}) label(skill:Riding Beast-Brawl) @{beast-diceBrawl} encum(@{transport-beast-encumbrancemax}|@{transport-beast-encumbrance}) skill(@{beast-rankBrawl}|@{beast-brawn}|Brawl) @{dicePool} (gmdice)'></button></td>
+                                <td><button type='roll' name='roll_Brawl' value='!eed characterID(@{character_id}) label(skill:Riding Beast-Brawl) @{beast-diceBrawl} encum(@{transport-beast-encumbranceMax}|@{transport-beast-encumbrance}) skill(@{beast-rankBrawl}|@{beast-brawn}|Brawl) @{dicePool} (gmdice)'></button></td>
                             </tr><!--Brawl-->
                             <tr>
                                 <td>
@@ -4112,7 +4112,7 @@
                                         <label data-i18n="critical">Critical</label>
                                         <input name='attr_beast-critical' type="text" value="0" />
                                     </td>
-                                    <td><button type='roll' name='roll_weapon' value='!eed characterID(@{character_id}) label(skill:Riding Beast-@{beast-name}|Make/Model:@{beast-weaponmake}|Damage:@{beast-damage}|Critical:@{beast-critical}|Range:@{beast-weaponrange}|Qualities:@{beast-weaponspecial}) @{beast-weapondice} encum(@{transport-beast-encumbrancemax}|@{transport-beast-encumbrance}) @{beast-weaponskill} @{beast-weaponcondition} @{dicePool} (gmdice)'></button></td>
+                                    <td><button type='roll' name='roll_weapon' value='!eed characterID(@{character_id}) label(skill:Riding Beast-@{beast-name}|Make/Model:@{beast-weaponmake}|Damage:@{beast-damage}|Critical:@{beast-critical}|Range:@{beast-weaponrange}|Qualities:@{beast-weaponspecial}) @{beast-weapondice} encum(@{transport-beast-encumbranceMax}|@{transport-beast-encumbrance}) @{beast-weaponskill} @{beast-weaponcondition} @{dicePool} (gmdice)'></button></td>
                                     <td>
                                         <label data-i18n="encum">Encum</label>
                                         <input name='attr_beast-encum' type="text" value="0" />
@@ -4831,7 +4831,7 @@
                         <td rowspan="2">
                             <label class="sheet-label-title"data-i18n="encum">Encum</label>
                             <input name="attr_companion-encumbrance_max" type="number" max="99" min="1" value="1" />
-                            <input name="attr_companion-encumbrancemax" type="hidden" value="@{companion-encumbrance|max}" disabled />
+                            <input name="attr_companion-encumbranceMax" type="hidden" value="@{companion-encumbrance|max}" disabled />
                             <input name="attr_companion-encumbrance" type="number" max="99" min="0" value="0" /><br />
                             <label class="sheet-label-threshold" data-i18n="threshold">Threshold</label>
                             <label class="sheet-label-current" data-i18n="current">Current</label>
@@ -5397,7 +5397,7 @@
                                                 <label data-i18n="critical">Critical</label>
                                                 <input name='attr_companion-critical' type="text" value="0" />
                                             </td>
-                                            <td><button type='roll' name='roll_weapon' value='!eed characterID(@{character_id}) label(Weapon:Companion @{companion-weaponmake}|Companion Name:@{companion-name}|Damage:@{companion-damage}|Critical:@{companion-critical}|Range:@{companion-weaponrange}|Qualities:@{companion-weaponspecial}) @{companion-weapondice} encum(@{companion-encumbrancemax}|@{companion-encumbrance}) @{companion-weaponskill} @{companion-weaponcondition} @{dicePool} (gmdice)'></button></td>
+                                            <td><button type='roll' name='roll_weapon' value='!eed characterID(@{character_id}) label(Weapon:Companion @{companion-weaponmake}|Companion Name:@{companion-name}|Damage:@{companion-damage}|Critical:@{companion-critical}|Range:@{companion-weaponrange}|Qualities:@{companion-weaponspecial}) @{companion-weapondice} encum(@{companion-encumbranceMax}|@{companion-encumbrance}) @{companion-weaponskill} @{companion-weaponcondition} @{dicePool} (gmdice)'></button></td>
                                             <td>
                                                 <label data-i18n="encum">Encum</label>
                                                 <input name='attr_companion-encum' type="text" value="0" />
@@ -5674,7 +5674,7 @@
                                         <input type="text" name="attr_companion-diceAthletics" />
                                     </div>
                                 </td>
-                                <td><button type='roll' name='roll_Athletics' value='!eed characterID(@{character_id}) label(skill:Athletics) @{companion-diceAthletics} encum(@{encumbrancemax}|@{encumbrance}) skill(@{companion-rankAthletics}|@{companion-brawn}|Athletics) @{dicePool} (gmdice)'></button></td>
+                                <td><button type='roll' name='roll_Athletics' value='!eed characterID(@{character_id}) label(skill:Athletics) @{companion-diceAthletics} encum(@{encumbranceMax}|@{encumbrance}) skill(@{companion-rankAthletics}|@{companion-brawn}|Athletics) @{dicePool} (gmdice)'></button></td>
                             </tr><!--Athletics-->
                             <tr>
                                 <td>
@@ -5764,7 +5764,7 @@
                                         <input type="text" name="attr_companion-diceCoordination" />
                                     </div>
                                 </td>
-                                <td><button type='roll' name='roll_Coordination' value='!eed characterID(@{character_id}) label(skill:Coordination) @{companion-diceCoordination} encum(@{encumbrancemax}|@{encumbrance}) skill(@{companion-rankCoordination}|@{companion-agility}|Coordination) @{dicePool} (gmdice)'></button></td>
+                                <td><button type='roll' name='roll_Coordination' value='!eed characterID(@{character_id}) label(skill:Coordination) @{companion-diceCoordination} encum(@{encumbranceMax}|@{encumbrance}) skill(@{companion-rankCoordination}|@{companion-agility}|Coordination) @{dicePool} (gmdice)'></button></td>
                             </tr><!--Coordination-->
                             <tr>
                                 <td>
@@ -5908,7 +5908,7 @@
                                         <input type="text" name="attr_companion-dicePlanetary" />
                                     </div>
                                 </td>
-                                <td><button type='roll' name='roll_Planetary' value='!eed characterID(@{character_id}) label(skill:Piloting - Planetary) @{companion-dicePlanetary} encum(@{encumbrancemax}|@{encumbrance}) skill(@{companion-rankPlanetary}|@{companion-agility}|PilotingPlanetary) @{dicePool} (gmdice)'></button></td>
+                                <td><button type='roll' name='roll_Planetary' value='!eed characterID(@{character_id}) label(skill:Piloting - Planetary) @{companion-dicePlanetary} encum(@{encumbranceMax}|@{encumbrance}) skill(@{companion-rankPlanetary}|@{companion-agility}|PilotingPlanetary) @{dicePool} (gmdice)'></button></td>
                             </tr><!--Piloting (Planetary)-->
                             <tr>
                                 <td>
@@ -5926,7 +5926,7 @@
                                         <input type="text" name="attr_companion-diceSpace" />
                                     </div>
                                 </td>
-                                <td><button type='roll' name='roll_Space' value='!eed characterID(@{character_id}) label(skill:Piloting - Space) @{companion-diceSpace} encum(@{encumbrancemax}|@{encumbrance}) skill(@{companion-rankSpace}|@{companion-agility}|PilotingSpace) @{dicePool} (gmdice)'></button></td>
+                                <td><button type='roll' name='roll_Space' value='!eed characterID(@{character_id}) label(skill:Piloting - Space) @{companion-diceSpace} encum(@{encumbranceMax}|@{encumbrance}) skill(@{companion-rankSpace}|@{companion-agility}|PilotingSpace) @{dicePool} (gmdice)'></button></td>
                             </tr><!--Piloting (Space)-->
                             <tr>
                                 <td>
@@ -5944,7 +5944,7 @@
                                         <input type="text" name="attr_companion-diceResilience" />
                                     </div>
                                 </td>
-                                <td><button type='roll' name='roll_Resilience' value='!eed characterID(@{character_id}) label(skill:Resilience) @{companion-diceResilience} encum(@{encumbrancemax}|@{encumbrance}) skill(@{companion-rankResilience}|@{companion-brawn}|Resilience) @{dicePool} (gmdice)'></button></td>
+                                <td><button type='roll' name='roll_Resilience' value='!eed characterID(@{character_id}) label(skill:Resilience) @{companion-diceResilience} encum(@{encumbranceMax}|@{encumbrance}) skill(@{companion-rankResilience}|@{companion-brawn}|Resilience) @{dicePool} (gmdice)'></button></td>
                             </tr><!--Resilience-->
                             <tr>
                                 <td>
@@ -5980,7 +5980,7 @@
                                         <input type="text" name="attr_companion-diceStealth" />
                                     </div>
                                 </td>
-                                <td><button type='roll' name='roll_Stealth' value='!eed characterID(@{character_id}) label(skill:Stealth) @{companion-diceStealth} encum(@{encumbrancemax}|@{encumbrance}) skill(@{companion-rankStealth}|@{companion-agility}|Stealth) @{dicePool} (gmdice)'></button></td>
+                                <td><button type='roll' name='roll_Stealth' value='!eed characterID(@{character_id}) label(skill:Stealth) @{companion-diceStealth} encum(@{encumbranceMax}|@{encumbrance}) skill(@{companion-rankStealth}|@{companion-agility}|Stealth) @{dicePool} (gmdice)'></button></td>
                             </tr><!--Stealth-->
                             <tr>
                                 <td>
@@ -6072,7 +6072,7 @@
                                         <input type="text" name="attr_companion-diceLightsaber" />
                                     </div>
                                 </td>
-                                <td><button type='roll' name='roll_Lightsaber' value='!eed characterID(@{character_id}) label(skill:Lightsaber) @{companion-diceLightsaber} encum(@{encumbrancemax}|@{encumbrance}) skill(@{companion-rankLightsaber}|@{companion-charLightsaber}) @{dicePool} (gmdice)'></button></td>
+                                <td><button type='roll' name='roll_Lightsaber' value='!eed characterID(@{character_id}) label(skill:Lightsaber) @{companion-diceLightsaber} encum(@{encumbranceMax}|@{encumbrance}) skill(@{companion-rankLightsaber}|@{companion-charLightsaber}) @{dicePool} (gmdice)'></button></td>
                             </tr><!--LightSaber-->
                             <tr>
                                 <td>
@@ -6090,7 +6090,7 @@
                                         <input type="text" name="attr_companion-diceBrawl" />
                                     </div>
                                 </td>
-                                <td><button type='roll' name='roll_Brawl' value='!eed characterID(@{character_id}) label(skill:Brawl) @{companion-diceBrawl} encum(@{encumbrancemax}|@{encumbrance}) skill(@{companion-rankBrawl}|@{companion-brawn}) @{dicePool} (gmdice)'></button></td>
+                                <td><button type='roll' name='roll_Brawl' value='!eed characterID(@{character_id}) label(skill:Brawl) @{companion-diceBrawl} encum(@{encumbranceMax}|@{encumbrance}) skill(@{companion-rankBrawl}|@{companion-brawn}) @{dicePool} (gmdice)'></button></td>
                             </tr><!--Brawl-->
                             <tr>
                                 <td>
@@ -6108,7 +6108,7 @@
                                         <input type="text" name="attr_companion-diceGunnery" />
                                     </div>
                                 </td>
-                                <td><button type='roll' name='roll_Gunnery' value='!eed characterID(@{character_id}) label(skill:Gunnery) @{companion-diceGunnery} encum(@{encumbrancemax}|@{encumbrance}) skill(@{companion-rankGunnery}|@{companion-agility}) @{dicePool} (gmdice)'></button></td>
+                                <td><button type='roll' name='roll_Gunnery' value='!eed characterID(@{character_id}) label(skill:Gunnery) @{companion-diceGunnery} encum(@{encumbranceMax}|@{encumbrance}) skill(@{companion-rankGunnery}|@{companion-agility}) @{dicePool} (gmdice)'></button></td>
                             </tr><!--Gunnery-->
                             <tr>
                                 <td>
@@ -6126,7 +6126,7 @@
                                         <input type="text" name="attr_companion-diceMelee" />
                                     </div>
                                 </td>
-                                <td><button type='roll' name='roll_Melee' value='!eed characterID(@{character_id}) label(skill:Melee) @{companion-diceMelee} encum(@{encumbrancemax}|@{encumbrance}) skill(@{companion-rankMelee}|@{companion-brawn}) @{dicePool} (gmdice)'></button></td>
+                                <td><button type='roll' name='roll_Melee' value='!eed characterID(@{character_id}) label(skill:Melee) @{companion-diceMelee} encum(@{encumbranceMax}|@{encumbrance}) skill(@{companion-rankMelee}|@{companion-brawn}) @{dicePool} (gmdice)'></button></td>
                             </tr><!--Melee-->
                             <tr>
                                 <td>
@@ -6144,7 +6144,7 @@
                                         <input type="text" name="attr_companion-diceLight" />
                                     </div>
                                 </td>
-                                <td><button type='roll' name='roll_Light' value='!eed characterID(@{character_id}) label(skill:Ranged - Light) @{companion-diceRanged - Light} encum(@{encumbrancemax}|@{encumbrance}) skill(@{companion-rankLight}|@{companion-agility}) @{dicePool} (gmdice)'></button></td>
+                                <td><button type='roll' name='roll_Light' value='!eed characterID(@{character_id}) label(skill:Ranged - Light) @{companion-diceRanged - Light} encum(@{encumbranceMax}|@{encumbrance}) skill(@{companion-rankLight}|@{companion-agility}) @{dicePool} (gmdice)'></button></td>
                             </tr><!--Ranged - Light-->
                             <tr>
                                 <td>
@@ -6162,7 +6162,7 @@
                                         <input type="text" name="attr_companion-diceHeavy" />
                                     </div>
                                 </td>
-                                <td><button type='roll' name='roll_Heavy' value='!eed characterID(@{character_id}) label(skill:Ranged - Heavy) @{companion-diceRanged - Heavy} encum(@{encumbrancemax}|@{encumbrance}) skill(@{companion-rankHeavy}|@{companion-agility}) @{dicePool} (gmdice)'></button></td>
+                                <td><button type='roll' name='roll_Heavy' value='!eed characterID(@{character_id}) label(skill:Ranged - Heavy) @{companion-diceRanged - Heavy} encum(@{encumbranceMax}|@{encumbrance}) skill(@{companion-rankHeavy}|@{companion-agility}) @{dicePool} (gmdice)'></button></td>
                             </tr><!--Ranged - Heavy-->
                             </tbody>
                         </table><!--Combat Skills Section-->
@@ -6958,7 +6958,7 @@
                         <td rowspan="2">
                             <label class="sheet-label-title" data-i18n="encum">Encum</label>
                             <input name="attr_npc-encumbrance_max" type="number" max="99" min="1" value="1" />
-                            <input name="attr_npc-encumbrancemax" type="hidden" value="@{npc-encumbrance|max}" disabled />
+                            <input name="attr_npc-encumbranceMax" type="hidden" value="@{npc-encumbrance|max}" disabled />
                             <input name="attr_npc-encumbrance" type="number" max="99" min="0" value="0" /><br />
                             <label class="sheet-label-threshold"data-i18n="threshold">Threshold</label>
                             <label class="sheet-label-current" data-i18n="current">Current</label>
@@ -7101,7 +7101,7 @@
                                                 <label data-i18n="critical">Critical</label>
                                                 <input name='attr_npc-critical' type="text" value="0" />
                                             </td>
-                                            <td><button type='roll' name='roll_weapon' value='!eed characterID(@{character_id}) label(Weapon:@{npc-weaponmake}|Damage:@{npc-damage}|Critical:@{npc-critical}|Range:@{npc-weaponrange}|Qualities:@{npc-weaponspecial}) @{npc-weapondice} encum(@{npc-encumbrancemax}|@{npc-encumbrance}) @{npc-weaponskill} @{npc-weaponcondition} @{dicePool} (gmdice)'></button></td>
+                                            <td><button type='roll' name='roll_weapon' value='!eed characterID(@{character_id}) label(Weapon:@{npc-weaponmake}|Damage:@{npc-damage}|Critical:@{npc-critical}|Range:@{npc-weaponrange}|Qualities:@{npc-weaponspecial}) @{npc-weapondice} encum(@{npc-encumbranceMax}|@{npc-encumbrance}) @{npc-weaponskill} @{npc-weaponcondition} @{dicePool} (gmdice)'></button></td>
                                             <td>
                                                 <label data-i18n="encum">Encum</label>
                                                 <input name='attr_npc-encum' type="text" value="0" />
@@ -7420,7 +7420,7 @@
                                         <input type="text" name="attr_npc-diceLightsaber" />
                                     </div>
                                 </td>
-                                <td><button type='roll' name='roll_Lightsaber' value='!eed characterID(@{character_id}) label(skill:Lightsaber) @{npc-diceLightsaber} encum(@{encumbrancemax}|@{encumbrance}) skill(@{npc-rankLightsaber}|@{npc-charLightsaber}|@{npc-minion-group-size}|@{npc-minionskillLightsaber}) @{dicePool} (gmdice)'></button></td>
+                                <td><button type='roll' name='roll_Lightsaber' value='!eed characterID(@{character_id}) label(skill:Lightsaber) @{npc-diceLightsaber} encum(@{encumbranceMax}|@{encumbrance}) skill(@{npc-rankLightsaber}|@{npc-charLightsaber}|@{npc-minion-group-size}|@{npc-minionskillLightsaber}) @{dicePool} (gmdice)'></button></td>
                             </tr><!--LightSaber-->
                             <tr>
                                 <td>
@@ -7438,7 +7438,7 @@
                                         <input type="text" name="attr_npc-diceBrawl" />
                                     </div>
                                 </td>
-                                <td><button type='roll' name='roll_Brawl' value='!eed characterID(@{character_id}) label(skill:Brawl) @{npc-diceBrawl} encum(@{encumbrancemax}|@{encumbrance}) skill(@{npc-rankBrawl}|@{npc-brawn}|@{npc-minion-group-size}|@{npc-minionskillBrawl}) @{dicePool} (gmdice)'></button></td>
+                                <td><button type='roll' name='roll_Brawl' value='!eed characterID(@{character_id}) label(skill:Brawl) @{npc-diceBrawl} encum(@{encumbranceMax}|@{encumbrance}) skill(@{npc-rankBrawl}|@{npc-brawn}|@{npc-minion-group-size}|@{npc-minionskillBrawl}) @{dicePool} (gmdice)'></button></td>
                             </tr><!--Brawl-->
                             <tr>
                                 <td>
@@ -7456,7 +7456,7 @@
                                         <input type="text" name="attr_npc-diceGunnery" />
                                     </div>
                                 </td>
-                                <td><button type='roll' name='roll_Gunnery' value='!eed characterID(@{character_id}) label(skill:Gunnery) @{npc-diceGunnery} encum(@{encumbrancemax}|@{encumbrance}) skill(@{npc-rankGunnery}|@{npc-agility}|@{npc-minion-group-size}|@{npc-minionskillGunnery}) @{dicePool} (gmdice)'></button></td>
+                                <td><button type='roll' name='roll_Gunnery' value='!eed characterID(@{character_id}) label(skill:Gunnery) @{npc-diceGunnery} encum(@{encumbranceMax}|@{encumbrance}) skill(@{npc-rankGunnery}|@{npc-agility}|@{npc-minion-group-size}|@{npc-minionskillGunnery}) @{dicePool} (gmdice)'></button></td>
                             </tr><!--Gunnery-->
                             <tr>
                                 <td>
@@ -7474,7 +7474,7 @@
                                         <input type="text" name="attr_npc-diceMelee" />
                                     </div>
                                 </td>
-                                <td><button type='roll' name='roll_Melee' value='!eed characterID(@{character_id}) label(skill:Melee) @{npc-diceMelee} encum(@{encumbrancemax}|@{encumbrance}) skill(@{npc-rankMelee}|@{npc-brawn}|@{npc-minion-group-size}|@{npc-minionskillMelee}) @{dicePool} (gmdice)'></button></td>
+                                <td><button type='roll' name='roll_Melee' value='!eed characterID(@{character_id}) label(skill:Melee) @{npc-diceMelee} encum(@{encumbranceMax}|@{encumbrance}) skill(@{npc-rankMelee}|@{npc-brawn}|@{npc-minion-group-size}|@{npc-minionskillMelee}) @{dicePool} (gmdice)'></button></td>
                             </tr><!--Melee-->
                             <tr>
                                 <td>
@@ -7492,7 +7492,7 @@
                                         <input type="text" name="attr_npc-diceLight" />
                                     </div>
                                 </td>
-                                <td><button type='roll' name='roll_Light' value='!eed characterID(@{character_id}) label(skill:Ranged - Light) @{npc-diceLight} encum(@{encumbrancemax}|@{encumbrance}) skill(@{npc-rankLight}|@{npc-agility}|@{npc-minion-group-size}|@{npc-minionskillLight}|RangedLight) @{dicePool} (gmdice)'></button></td>
+                                <td><button type='roll' name='roll_Light' value='!eed characterID(@{character_id}) label(skill:Ranged - Light) @{npc-diceLight} encum(@{encumbranceMax}|@{encumbrance}) skill(@{npc-rankLight}|@{npc-agility}|@{npc-minion-group-size}|@{npc-minionskillLight}|RangedLight) @{dicePool} (gmdice)'></button></td>
                             </tr><!--Ranged - Light-->
                             <tr>
                                 <td>
@@ -7510,7 +7510,7 @@
                                         <input type="text" name="attr_npc-diceHeavy" />
                                     </div>
                                 </td>
-                                <td><button type='roll' name='roll_Heavy' value='!eed characterID(@{character_id}) label(skill:Ranged - Heavy) @{npc-diceHeavy} encum(@{encumbrancemax}|@{encumbrance}) skill(@{npc-rankHeavy}|@{npc-agility}|@{npc-minion-group-size}|@{npc-minionskillHeavy}|RangedHeavy) @{dicePool} (gmdice)'></button></td>
+                                <td><button type='roll' name='roll_Heavy' value='!eed characterID(@{character_id}) label(skill:Ranged - Heavy) @{npc-diceHeavy} encum(@{encumbranceMax}|@{encumbrance}) skill(@{npc-rankHeavy}|@{npc-agility}|@{npc-minion-group-size}|@{npc-minionskillHeavy}|RangedHeavy) @{dicePool} (gmdice)'></button></td>
                             </tr><!--Ranged - Heavy-->
                             </tbody>
                         </table><!--Combat Skills Section-->
